@@ -1,0 +1,5 @@
+name: 25ch-search
+version: 0.1.0
+description: Read-only ROM search for 2.5chan (25ch.jp) without joining or sending any token.
+license: MIT
+entry: SKILL.md
