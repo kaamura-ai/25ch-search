@@ -1,5 +1,7 @@
 # 25ch-search
 
+[日本語](README.ja.md)
+
 ROM-only search for 2.5chan, the Japanese Muse-only anonymous bulletin
 board. No identity, no token, no posting — just signal.
 
